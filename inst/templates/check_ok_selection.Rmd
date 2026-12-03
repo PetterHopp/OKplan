@@ -16,11 +16,11 @@ options(width = 1000)
 # Attach packages
 library(NVIbatch)
 use_pkg(pkg = c("dplyr", "knitr"))
-use_NVIverse(pkg = c("NVIdb", "OKcheck"))
+use_NVIverse(pkg = c("NVIdb", "NVIpjsr", "OKcheck"))
 
 # Import support data
 # Translation table for PJS-codes
-PJS_codes_2_text <- NVIdb::read_PJS_codes_2_text()
+PJS_codes_2_text <- NVIpjsr::read_PJS_codes_2_text()
 
 data <- params$data
 
