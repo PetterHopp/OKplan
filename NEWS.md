@@ -29,21 +29,6 @@
 - Added the table definition: "mt_herd_standard_csv" to `OK_column_standards` to be used when reporting ok selection lists to MT as csv files.
 
 
-## Bug fixes:
-
--
-
-
-## Other changes:
-
-- 
-
-
-## BREAKING CHANGES:
-
--
-
-
 # OKplan 0.9.2 - (2026-11-17)
 
 ## New features:
