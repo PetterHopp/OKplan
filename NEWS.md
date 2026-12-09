@@ -7,12 +7,14 @@
 
 ## Bug fixes:
 
--
+- Updated "check_ok_selection.Rmd" to use `NVIpjsr` in stead of `NVIdb` for moved functions.
 
 
 ## Other changes:
 
--
+- Updated OK_column_standards with last changes in 2026.
+
+- Changed license to Apache license 2.0.
 
 
 ## BREAKING CHANGES:
